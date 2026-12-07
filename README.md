@@ -1,53 +1,16 @@
 # Data Structures and Algorithms III
 
-> Algorithmic problem solving, practical implementations and document similarity analysis.
+My practical programs, skill session codes and project work from the DSA-3 course.
 
-![DSA](https://img.shields.io/badge/Focus-Algorithms-blue)
-![Coursework](https://img.shields.io/badge/Type-Academic_Project-lightgrey)
+## Word-Level Plagiarism Checker
 
-## Featured Project
+The main project in this repository explores how data structures and algorithms can be used to compare short documents at the word level.
 
-### Word-Level Plagiarism Checker
+The project focuses on document similarity and algorithmic problem solving. Similarity alone does not establish plagiarism.
 
-An academic project exploring word-level similarity between short documents using data structures and algorithmic techniques.
-
-## Conceptual Workflow
-
-```mermaid
-flowchart LR
-    A[Input Documents] --> B[Word Processing]
-    B --> C[Word-Level Comparison]
-    C --> D[Similarity Analysis]
-    D --> E[Result]
-```
-
-## Repository Contents
-
-- Word-Level Plagiarism Checker project
-- Practical programming exercises
-- Skill session implementations
-- Algorithmic problem-solving programs
-
-## Learning Objectives
-
-- Select appropriate data structures.
-- Analyze algorithmic efficiency.
-- Apply algorithms to text-processing problems.
-- Develop structured problem-solving skills.
-
-## Scope
-
-Word-level similarity is not conclusive proof of plagiarism. This project is intended for academic algorithm exploration.
+The repository also includes regular programming exercises completed throughout the course.
 
 
 ---
 
-## Author
-
-**Kamtam Priyanka**
-
-B.Tech — Computer Science & Information Technology  
-KLH University
-
-[GitHub Portfolio](https://github.com/KAMTAM-PRIYANKA23) |
-[LinkedIn](https://www.linkedin.com/in/kamtam-priyanka-2682a6364/)
+[Kamtam Priyanka](https://github.com/KAMTAM-PRIYANKA23) | [LinkedIn](https://www.linkedin.com/in/kamtam-priyanka-2682a6364/)
